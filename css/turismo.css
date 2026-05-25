@@ -1,0 +1,55 @@
+/* turismo.css */
+
+.tour-featured {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.tour-featured .tour-card {
+    width: 100%;
+    max-width: 500px; 
+}
+
+.tour-featured .tour-card img {
+    height: 250px; 
+}
+
+.tour-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.tour-card {
+    text-align: center;
+    background: white;
+    padding-bottom: 1rem;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.tour-card img {
+    border-radius: 0;
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.tour-card h3 {
+    margin-bottom: 0.5rem;
+}
+
+.tour-card p {
+    padding: 0 1rem;
+    margin-bottom: 1rem;
+}
+
+.tour-card a {
+    color: var(--colombia-blue);
+    text-decoration: none;
+    font-weight: bold;
+}

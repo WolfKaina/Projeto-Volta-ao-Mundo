@@ -1,0 +1,52 @@
+/* cultura.css */
+.culture-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.culture-item {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-left: 5px solid var(--colombia-yellow);
+    display: flex;
+    flex-direction: column;
+}
+
+.culture-item h3 {
+    color: var(--colombia-red);
+    margin-bottom: 0.5rem;
+}
+
+.culture-item p {
+    margin-bottom: 0.5rem;
+}
+
+.culture-item ul {
+    margin-left: 1.5rem;
+    margin-top: 1rem;
+}
+
+/* Estilização dos blocos de mídias (imagens e vídeo) */
+.media-container {
+    display: flex;
+    gap: 10px;
+    margin: 1rem 0;
+    justify-content: center;
+    align-items: center;
+}
+
+.media-container img {
+    width: 48%; /* Mantém as duas imagens lado a lado */
+    height: 180px; /* Altura fixa para manter alinhamento */
+    object-fit: cover; /* Evita que a imagem fique esticada */
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.media-container iframe {
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
